@@ -1,0 +1,136 @@
+<resources>
+    <string name="app_name">Forfettario 2026</string>
+    <string name="app_subtitle">Simulatore Regime Forfettario</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_simulatore">Simulatore</string>
+    <string name="nav_inverso">Inverso</string>
+    <string name="nav_scadenze">Scadenze</string>
+    <string name="nav_storico">Storico</string>
+
+    <!-- Disclaimer Footer -->
+    <string name="legal_disclaimer">Simulazione a scopo informativo. Consulta sempre il tuo commercialista per il calcolo ufficiale.</string>
+
+    <!-- Simulatore Screen -->
+    <string name="simulatore_title">Simulatore Netto 2026</string>
+    <string name="hero_netto_annuale">Netto in Tasca (Annuale)</string>
+    <string name="hero_netto_mensile">Netto Mensile</string>
+    <string name="hero_badge_accantonamento">Accantona il %1$s%% di ogni fattura</string>
+    <string name="hero_pressione_fiscale">Pressione fiscale reale</string>
+    <string name="label_fatturato_annuo">Fatturato Annuo (€)</string>
+    <string name="hint_fatturato_annuo">Es. 45000</string>
+    <string name="error_fatturato_invalido">Inserisci un importo valido tra 0 € e 100.000 €</string>
+    <string name="soglia_label">Monitoraggio soglia 85.000 €</string>
+    <string name="soglia_ok">Entro la soglia ordinaria del Regime Forfettario</string>
+    <string name="soglia_attenzione">Fascia di attenzione: vicino alla soglia di 85.000 €</string>
+    <string name="soglia_superata" formatted="false">Attenzione: superamento soglia 85.000€ (uscita dal regime nell\'anno successivo; oltre 100.000€ uscita immediata)</string>
+    <string name="section_parametri_fiscali">Parametri Fiscali</string>
+    <string name="label_codice_ateco">Codice ATECO e Coefficiente</string>
+    <string name="search_ateco_placeholder">Cerca professione, codice ATECO o %</string>
+    <string name="ateco_empty_search">Nessuna categoria ATECO trovata</string>
+    <string name="ateco_modal_title">Seleziona Categoria ATECO</string>
+    <string name="ateco_coeff_badge">Coeff. %1$d%%</string>
+    <string name="label_aliquota_imposta">Aliquota Imposta Sostitutiva</string>
+    <string name="aliquota_startup">5% Startup (Primi 5 anni)</string>
+    <string name="aliquota_ordinaria">15% Ordinaria</string>
+    <string name="label_cassa_previdenziale">Cassa Previdenziale INPS</string>
+    <string name="cassa_gestione_separata">Gestione Separata</string>
+    <string name="cassa_artigiani">Artigiani</string>
+    <string name="cassa_commercianti">Commercianti</string>
+    <string name="label_riduzione_contributiva">Riduzione Contributiva</string>
+    <string name="desc_riduzione_gs" formatted="false">Aliquota ridotta al 24% (anziché 26,07%) per lavoratori dipendenti o pensionati</string>
+    <string name="desc_riduzione_ac">Riduzione del 35% sui contributi INPS totali (fissi + eccedenza)</string>
+    <string name="section_dettaglio_calcolo">Dettaglio del Calcolo</string>
+    <string name="row_reddito_lordo">Reddito Lordo (Fatturato × Coeff.)</string>
+    <string name="row_contributi_inps">Contributi INPS</string>
+    <string name="row_reddito_imponibile">Reddito Imponibile</string>
+    <string name="row_imposta_sostitutiva">Imposta Sostitutiva (%1$s)</string>
+    <string name="row_totale_trattenute">Totale Imposte e Contributi</string>
+    <string name="btn_salva_simulazione">Salva simulazione nello Storico</string>
+    <string name="msg_simulazione_salvata">Simulazione salvata nello Storico</string>
+    <string name="preset_fatturato_25k">25k €</string>
+    <string name="preset_fatturato_45k">45k €</string>
+    <string name="preset_fatturato_65k">65k €</string>
+    <string name="preset_fatturato_85k">85k €</string>
+
+    <!-- Calcolo Inverso Screen -->
+    <string name="inverso_title">Calcolo Inverso Fattura</string>
+    <string name="inverso_subtitle">Calcola l\'importo esatto da fatturare al cliente partendo dal netto desiderato</string>
+    <string name="label_netto_desiderato">Quanto vuoi guadagnare netto?</string>
+    <string name="hint_netto_desiderato">Es. 2000</string>
+    <string name="hero_lordo_da_fatturare">Lordo da Fatturare al Cliente</string>
+    <string name="hero_totale_documento">Totale Documento (con bollo)</string>
+    <string name="inverso_accantonamento_info">Imposte e contributi stimati: %1$s (%2$s%%)</string>
+    <string name="bollo_badge_active">+ 2,00 € Marca da Bollo obbligatoria (&gt; 77,47 €)</string>
+    <string name="bollo_badge_exempt">Esente da Marca da Bollo (importo ≤ 77,47 €)</string>
+    <string name="bollo_note_detail">Per fatture superiori a 77,47 € in Regime Forfettario è prevista la marca da bollo virtuale da 2,00 €, generalmente addebitata al cliente.</string>
+    <string name="inverso_profile_card_title">Profilo Fiscale Applicato</string>
+    <string name="inverso_profile_summary">%1$s • Coeff. %2$d%% • Aliquota %3$s</string>
+    <string name="inverso_breakdown_title">Ripartizione Singola Fattura</string>
+    <string name="inverso_row_netto_target">Netto desiderato in tasca</string>
+    <string name="inverso_row_inps_stimato">Quota INPS stimata</string>
+    <string name="inverso_row_imposta_stimata">Quota Imposta Sostitutiva</string>
+    <string name="inverso_row_bollo">Marca da Bollo (art. 13 DPR 642/72)</string>
+    <string name="btn_salva_fattura">Salva fattura nello Storico</string>
+    <string name="msg_fattura_salvata">Fattura salvata nello Storico</string>
+    <string name="preset_netto_1000">1.000 €</string>
+    <string name="preset_netto_2000">2.000 €</string>
+    <string name="preset_netto_3500">3.500 €</string>
+    <string name="preset_netto_5000">5.000 €</string>
+
+    <!-- Scadenze F24 Screen -->
+    <string name="scadenze_title">Scadenze Fiscali F24</string>
+    <string name="scadenze_subtitle">Stima dinamica dei versamenti su base %1$s</string>
+    <string name="toggle_primo_anno">Primo Anno di Attività</string>
+    <string name="toggle_anno_regime">Anno Successivo (a regime)</string>
+    <string name="scadenze_primo_anno_note">Nel primo anno di Partita IVA non hai saldi né acconti dell\'anno precedente da versare a giugno/novembre: i primi saldi si pagheranno nell\'anno successivo. Se sei Artigiano o Commerciante, restano dovute le rate trimestrali fisse INPS.</string>
+    <string name="scadenze_regime_note">Calcolo stimato a regime costante: include Saldo anno precedente (al netto degli acconti già versati o stimati sul carico annuo) e Acconti per l\'anno in corso.</string>
+    <string name="scadenze_hero_totale">Totale F24 Annuo Stimato</string>
+    <string name="scadenza_30_giugno_title">30 Giugno</string>
+    <string name="scadenza_30_giugno_subtitle">Saldo + Primo Acconto</string>
+    <string name="scadenza_30_novembre_title">30 Novembre</string>
+    <string name="scadenza_30_novembre_subtitle">Secondo Acconto</string>
+    <string name="scadenza_voce_imposta_saldo_acconto">Imposta Sostitutiva (1° Acconto 50%)</string>
+    <string name="scadenza_voce_imposta_secondo_acconto">Imposta Sostitutiva (2° Acconto 50%)</string>
+    <string name="scadenza_voce_inps_gs_primo">INPS Gestione Separata (1° Acconto 40%)</string>
+    <string name="scadenza_voce_inps_gs_secondo">INPS Gestione Separata (2° Acconto 40%)</string>
+    <string name="scadenza_voce_saldo_residuo">Saldo residuo anno precedente (20% INPS)</string>
+    <string name="scadenza_voce_eccedenza_ac_primo">INPS Eccedenza Minimale (1° Acconto 50%)</string>
+    <string name="scadenza_voce_eccedenza_ac_secondo">INPS Eccedenza Minimale (2° Acconto 50%)</string>
+    <string name="section_rate_fisse_inps">Rate Trimestrali Fisse INPS (%1$s)</string>
+    <string name="rata_1_title">16 Maggio — 1ª Rata Fissa</string>
+    <string name="rata_2_title">20 Agosto — 2ª Rata Fissa</string>
+    <string name="rata_3_title">16 Novembre — 3ª Rata Fissa</string>
+    <string name="rata_4_title">16 Febbraio (anno succ.) — 4ª Rata Fissa</string>
+    <string name="scadenza_zero_primo_anno">0,00 € (nessun saldo o acconto dovuto nel primo anno)</string>
+
+    <!-- Storico Screen -->
+    <string name="storico_title">Storico Salvato</string>
+    <string name="storico_subtitle">Simulazioni e fatture salvate sul dispositivo</string>
+    <string name="filter_tutte">Tutte</string>
+    <string name="filter_simulazioni">Simulazioni</string>
+    <string name="filter_fatture">Fatture</string>
+    <string name="storico_badge_simulazione">Simulazione</string>
+    <string name="storico_badge_fattura">Fattura Inversa</string>
+    <string name="storico_empty_title">Nessun salvataggio presente</string>
+    <string name="storico_empty_desc">Salva una simulazione annuale o un calcolo inverso per ritrovarli qui e ricaricarli in un tocco.</string>
+    <string name="storico_delete_cd">Elimina elemento salvato</string>
+    <string name="storico_load_hint">Tocca per caricare nel calcolatore</string>
+    <string name="storico_item_fatturato">Fatturato: %1$s</string>
+    <string name="storico_item_netto">Netto: %1$s</string>
+    <string name="storico_item_lordo_fattura">Lordo fattura: %1$s</string>
+    <string name="storico_item_netto_target">Netto target: %1$s</string>
+    <string name="msg_elemento_eliminato">Elemento rimosso dallo Storico</string>
+    <string name="msg_elemento_caricato">Parametri caricati dal salvataggio</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_search_icon">Cerca categoria ATECO</string>
+    <string name="cd_clear_search">Cancella ricerca</string>
+    <string name="cd_close_dialog">Chiudi finestra</string>
+    <string name="cd_dropdown_arrow">Apri menu selezione</string>
+    <string name="cd_warning_icon">Avviso soglia</string>
+    <string name="cd_bollo_icon">Informazione marca da bollo</string>
+    <string name="cd_calendar_icon">Scadenza F24</string>
+    <string name="cd_save_icon">Salva nello storico</string>
+    <string name="cd_empty_history">Storico vuoto</string>
+</resources>

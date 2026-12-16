@@ -1,0 +1,6 @@
+{
+  "name": "Forfettario 2026",
+  "description": "Simulatore fiscale, calcolo inverso fattura, scadenze F24 e storico per il Regime Forfettario italiano 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
